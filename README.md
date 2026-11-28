@@ -37,7 +37,7 @@
 [![blinkie marquee](marquee.svg)](https://raw.githubusercontent.com/TheLongLongHoliday/TheLongLongHoliday/298fbfa03089c4898f9221da7754709976f485e4/marquee.svg)
 
 <p align="center">
-  ⸝⸝‎ ‎ ⸝⸝‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎ $${\color{BurlyWood}the \space 𝚐𝚛𝚊𝚙𝚑𝚒𝚌𝚜 \space 𝚊𝚛𝚎 \space 𝙽𝙾𝚃 \space 𝚖𝚒𝚗𝚎,} $$‎ <a href="https://www.tumblr.com/soongtypecreative">this cool person</a> $${\color{BurlyWood}\space 𝚖𝚊𝚍𝚎 \space 𝚝𝚑𝚎𝚖!! \space :3} $$‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎ ‎⸝⸝‎ ‎ ⸝⸝‎
+   ☆‎ ‎ ⸝⸝‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎ $${\color{BurlyWood}the \space 𝚐𝚛𝚊𝚙𝚑𝚒𝚌𝚜 \space 𝚊𝚛𝚎 \space 𝙽𝙾𝚃 \space 𝚖𝚒𝚗𝚎,} $$‎ <a href="https://www.tumblr.com/soongtypecreative">this cool person</a> $${\color{BurlyWood}\space 𝚖𝚊𝚍𝚎 \space 𝚝𝚑𝚎𝚖!! \space :3} $$‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎ ‎⸝⸝‎ ‎  ☆‎
 </p>
 <p align="center">
   <sub><a href="https://github.com/Knox-Event">ᴋɴᴏx-ᴇᴠᴇɴᴛ</a> ⭒ 
