@@ -45,7 +45,8 @@
   <a href="https://github.com/title-town">ᴛɪᴛʟᴇ-ᴛᴏᴡɴ</a> ⭒ 
   <a href="https://github.com/pt-friendships">ᴘᴛ-ꜰʀɪᴇɴᴅꜱʜɪᴘꜱ</a> ⭒ 
   <a href="https://github.com/piddlesjet">ᴘɪᴅᴅʟᴇꜱᴊᴇᴛ</a> ⭒ 
-  <a href="https://github.com/marvelous-pt">ᴍᴀʀᴠᴇʟᴏᴜꜱ-ᴘᴛ</a></sub>
+  <a href="https://github.com/marvelous-pt">ᴍᴀʀᴠᴇʟᴏᴜꜱ-ᴘᴛ</a> ⭒ 
+  <a href="https://github.com/pt-everypony">ᴘᴛ-ᴇᴠᴇʀʏᴘᴏɴʏ</a></sub>
 </p>
 
 <div align="center">
