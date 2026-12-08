@@ -49,7 +49,7 @@
   <a href="https://github.com/pt-everypony">ᴘᴛ-ᴇᴠᴇʀʏᴘᴏɴʏ</a> ⭒ 
   <a href="https://github.com/music-town">ᴍᴜꜱɪᴄ-ᴛᴏᴡɴ</a> ⭒ 
   <a href="https://github.com/Bunny-town">ʙᴜɴɴʏ-ᴛᴏᴡɴ</a> ⭒ 
-  <a href="https://github.com/pony-town-nominations">ᴘᴏɴʏ-ᴛᴏᴡɴ-ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ ⭒ </a>
+  <a href="https://github.com/pony-town-nominations">ᴘᴏɴʏ-ᴛᴏᴡɴ-ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ</a> ⭒
   <a href="https://github.com/PT-OF-CHRISTMAS">ᴘᴛ-ᴏꜰ-ᴄʜʀɪꜱᴛᴍᴀꜱ
 </a>
   </sub>
