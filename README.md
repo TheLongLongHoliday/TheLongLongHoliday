@@ -56,7 +56,8 @@
 </p>
 <p align="center">
   <sub><a href="https://github.com/pts-r0ttingeyes">ᴘᴛꜱ-ʀ0ᴛᴛɪɴɢᴇʏᴇꜱ</a> ⭒ 
-  <a href="https://github.com/PIERCE-THE-PONY">ᴘɪᴇʀᴄᴇ-ᴛʜᴇ-ᴘᴏɴʏ
+  <a href="https://github.com/PIERCE-THE-PONY">ᴘɪᴇʀᴄᴇ-ᴛʜᴇ-ᴘᴏɴʏ</a> ⭒
+  <a href="https://github.com/pt-hall-of-fans">ᴘᴛ-ʜᴀʟʟ-ᴏꜰ-ꜰᴀɴꜱ
 </a>
   </sub>
 </p>
