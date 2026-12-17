@@ -58,7 +58,10 @@
   <sub><a href="https://github.com/pts-r0ttingeyes">ᴘᴛꜱ-ʀ0ᴛᴛɪɴɢᴇʏᴇꜱ</a> ⭒ 
   <a href="https://github.com/PIERCE-THE-PONY">ᴘɪᴇʀᴄᴇ-ᴛʜᴇ-ᴘᴏɴʏ</a> ⭒
   <a href="https://github.com/pt-hall-of-fans">ᴘᴛ-ʜᴀʟʟ-ᴏꜰ-ꜰᴀɴꜱ</a> ⭒ 
-  <a href="https://github.com/pt-fandom">ᴘᴛ-ꜰᴀɴᴅᴏᴍ
+  <a href="https://github.com/pt-fandom">ᴘᴛ-ꜰᴀɴᴅᴏᴍ</a> ⭒ 
+  <a href="https://github.com/herebyguilty-pt">ʜᴇʀᴇʙʏɢᴜɪʟᴛʏ-ᴘᴛ</a> ⭒ 
+  <a href="https://github.com/PonyTown-collective">ᴘᴏɴʏᴛᴏᴡɴ-ᴄᴏʟʟᴇᴄᴛɪᴠᴇ</a> ⭒ 
+  <a href="https://github.com/appreciation-pt">ᴀᴘᴘʀᴇᴄɪᴀᴛɪᴏɴ-ᴘᴛ
 </a>
   </sub>
 </p>
