@@ -15,4 +15,4 @@
 </div>
 
 
-$${\color{BurlyWood}the \space 𝚐𝚛𝚊𝚙𝚑𝚒𝚌𝚜 \space 𝚊𝚛𝚎 \space 𝙽𝙾𝚃 \space 𝚖𝚒𝚗𝚎,} $$‎
+$${\color{d1fb2b}the \space 𝚐𝚛𝚊𝚙𝚑𝚒𝚌𝚜 \space 𝚊𝚛𝚎 \space 𝙽𝙾𝚃 \space 𝚖𝚒𝚗𝚎,} $$‎
