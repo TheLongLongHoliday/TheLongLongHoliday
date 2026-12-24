@@ -4,22 +4,26 @@
 <br>
 <div align="center">
   <img src="https://github.com/user-attachments/assets/6deeef4a-1f4a-494c-8f58-11faab412e02" width="500" align="left"/>
-  <p style="font-size: 16px;">
-        ❝  The struggle itself is what is most important. ❞
-      </p>
-  <p align="center">
-    <p align="center">
+  <p align="left">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Moon+Dance&size=25&pause=1000&color=CEDE5C&center=true&vCenter=true&repeat=false&width=390&height=40&lines=%E2%9D%9D++The+struggle+itself+is+what+is+most+important.+%E2%9D%9E" alt="Typing SVG" />
+  </a>
+  </p>
+  <p align="left">
   <a href="https://ltcommanderkuna.straw.page/">
-    <img src="https://github.com/user-attachments/assets/4868b3dd-f82e-432d-9c08-11a0fe2a4ca2" width="13%" align="center"/>
+    <img src="https://github.com/user-attachments/assets/4868b3dd-f82e-432d-9c08-11a0fe2a4ca2" width="13%"/>
+    &nbsp;
   </a>
   <a href="https://kuna.atabook.org/">
-    <img src="https://github.com/user-attachments/assets/5bf7ee51-591b-4d92-82c2-41667247ed96" width="15%" align="center"/>
+    <img src="https://github.com/user-attachments/assets/5bf7ee51-591b-4d92-82c2-41667247ed96" width="15%"/>
   </a>
   <a href="https://colormytree.me/2026/01KBK8PCXKKQAD1GJEGKW7FXJR">
-    <img src="https://github.com/user-attachments/assets/60fdbe84-7153-4bdc-a2c2-7a1988764289" width="15%" align="center"/>
+    <img src="https://github.com/user-attachments/assets/60fdbe84-7153-4bdc-a2c2-7a1988764289" width="15%"/>
   </a>
 </p>
 </table>
+</div>
+<div align="left">
   <details>
     <summary>$${\color{yellow}𝘳𝘦𝘸𝘢𝘳𝘥𝘴:} $$</summary>
     <p align="center">
