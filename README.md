@@ -15,4 +15,4 @@
 </div>
 
 
-$${\color{CaputMortuum}the \space 𝚐𝚛𝚊𝚙𝚑𝚒𝚌𝚜 \space 𝚊𝚛𝚎 \space 𝙽𝙾𝚃 \space 𝚖𝚒𝚗𝚎,} $$‎
+$${\color{gold}the \space 𝚐𝚛𝚊𝚙𝚑𝚒𝚌𝚜 \space 𝚊𝚛𝚎 \space 𝙽𝙾𝚃 \space 𝚖𝚒𝚗𝚎,} $$‎
