@@ -8,6 +8,9 @@
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=Moon+Dance&size=25&pause=1000&color=CEDE5C&center=true&vCenter=true&repeat=false&width=390&height=40&lines=%E2%9D%9D++The+struggle+itself+is+what+is+most+important.+%E2%9D%9E" alt="Typing SVG" />
   </a>
+<div align="left">
+  <img src="https://64.media.tumblr.com/5d3fa33ce2f4ed2564b2dab2e92db663/ba24d8005f3ec98f-7d/s540x810/ec10eb57a148eb971cb047505bbd8225029be9f2.gifv" width="400"/>
+</div>
   </p>
   <p align="left">
   <a href="https://ltcommanderkuna.straw.page/">
@@ -20,7 +23,10 @@
   <a href="https://colormytree.me/2026/01KBK8PCXKKQAD1GJEGKW7FXJR">
     <img src="https://github.com/user-attachments/assets/60fdbe84-7153-4bdc-a2c2-7a1988764289" width="15%"/>
   </a>
-</p>
+  </p>
+  
+
+
 </table>
 </div>
 <div align="left">
@@ -59,9 +65,8 @@
 
 
 
-
-
-
-
-
-
+```
+This text sits on a grey background.
+You can have multiple lines.
+But it's plain text only — no markdown, no images, no HTML.
+```   
