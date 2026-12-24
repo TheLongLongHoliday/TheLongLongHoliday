@@ -10,7 +10,7 @@
   <p align="center">
     <p align="center">
   <a href="https://ltcommanderkuna.straw.page/">
-    <img src="https://github.com/user-attachments/assets/b537818f-dcbf-49a6-a9e2-36aa870345cd" width="15%" align="center"/>
+    <img src="https://github.com/user-attachments/assets/4868b3dd-f82e-432d-9c08-11a0fe2a4ca2" width="13%" align="center"/>
   </a>
   <a href="https://kuna.atabook.org/">
     <img src="https://github.com/user-attachments/assets/5bf7ee51-591b-4d92-82c2-41667247ed96" width="15%" align="center"/>
@@ -51,3 +51,13 @@
 <div align="center">
   <img src="https://github.com/user-attachments/assets/64f6d7b7-564a-4024-9a28-e9cd0ce95860" />
 </div>
+
+
+
+
+
+
+
+
+
+L<img width="1096" height="354" alt="Untitled250_20261224203921" src="" />
