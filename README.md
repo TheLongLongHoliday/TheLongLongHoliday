@@ -49,7 +49,6 @@
 </a>
   </sub>
 </p>
-</details>
 </div>
 <br>
 <div align="center">
@@ -64,4 +63,5 @@
 
 
 
-L<img width="1096" height="354" alt="Untitled250_20261224203921" src="" />
+
+
