@@ -83,7 +83,8 @@
   </tr>
 </table>
 </div>
-<div align="left">
+  <br>
+<div align="center">
   <img src="https://img.shields.io/badge/❝%20...eventually%20anticipated,%20and%20even%20missed%20when%20absent.%20❞-352118" />
 </div>
 <br>
