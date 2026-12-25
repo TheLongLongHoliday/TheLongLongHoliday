@@ -29,7 +29,7 @@
 <table align="left">
   <tr>
     <td align="center" valign="middle" width="200">
-      <p>$${\color{brown}Kuna} $$ $${\color{Peru}or} $$ $${\color{BurlyWood}Data} $$</p>
+      <p>$${\color{brown}𝙺𝚞𝚗𝚊} $$ $${\color{Peru}or} $$ $${\color{BurlyWood}𝙳𝚊𝚝𝚊} $$</p>
       <p>$${\color{Sienna}he/him} $$ $${\color{SandyBrown}aroace} $$ $${\color{tan}trans} $$</p>
       <div align="center">
         <details>
