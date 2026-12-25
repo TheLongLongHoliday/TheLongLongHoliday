@@ -56,14 +56,20 @@
   <a href="https://github.com/pt-ship-nominations">ᴘᴛ-ꜱʜɪᴘ-ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ
 </a>
   </sub>
+          </p>
+      </div>
+  <details>
+    <summary>$${\color{DarkGoldenrod}dni:} $$</summary>
+    <p align="center">
+  <sub> <a href="https://basic-dni.crd.co/">basic dni</a> + AI users + proshippers + RPF + shotacons + stans of problematic people + anti-otherkin</sub>
 </p>
+  </details>
     </td>
     <td align="center" width="200">
-      <img src="https://github.com/user-attachments/assets/4c66cb3e-b43e-4125-9789-ff9588cab058" width="150" />
+      <img src="https://github.com/user-attachments/assets/9dc3e34c-b0c9-49fb-b41b-72713be0ac70" width="150" />
       <sub>$${\color{tan}art \space by \space m0rbs \space on \space tumblr} $$</sub>
     </td>
 </table>
-<br>
 </div>
 <br>
 <div align="center">
@@ -76,4 +82,6 @@
 
 
 
-L
+
+
+
