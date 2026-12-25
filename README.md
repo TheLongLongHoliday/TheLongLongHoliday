@@ -14,7 +14,7 @@
   </p>
   <p align="left">
   <a href="https://ltcommanderkuna.straw.page/">
-    <img src="https://github.com/user-attachments/assets/63980cec-0801-4160-9038-d0f8c8364a2e" width="16%"/>
+    <img src="https://github.com/user-attachments/assets/a3169564-1557-4a74-9c6a-843d2d07103a" width="13%"/>
     &nbsp;
   </a>
   <a href="https://kuna.atabook.org/">
@@ -86,3 +86,4 @@
 
 
 
+L<img width="1096" height="354" alt="Untitled250_20261224203921" src="" />
