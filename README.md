@@ -72,13 +72,6 @@
     </td>
 </table>
 </div>
-<br>
-          
-<div align="center">
-  <img src="https://64.media.tumblr.com/f397ff6d749fe8f13f5f4bf31a1ef43f/d1215376253edf62-7f/s250x400/d26eb209d83ffc3beceaa4a6a25c5a94807d4731.gifv" width="30%" />
-  &nbsp;&nbsp;&nbsp;<img src="https://64.media.tumblr.com/5f38bd517ffb70d12ff27cf8bea3352c/d70a634eba414e06-d6/s250x400/667e27c3a56648cd04711b153b48a6d10d37a2c4.gifv" width="30%" />
-  &nbsp;&nbsp;&nbsp;<img src="https://64.media.tumblr.com/acdbb9ce3d97c73f452b42532f5c1268/d1215376253edf62-b9/s250x400/53c9e14e17a0a74e1cbfa8960705cf5a3c6876af.gifv" width="30%" />
-</div>
 <br><div align="center">
   <img src="https://64.media.tumblr.com/3e3bbf75d1e1a9b76e636b0bf55803a0/86671eb89df4ffb2-38/s640x960/36168538d0e3fd099d11580fe48f66479aebcd3b.gifv" />
   <br><img src="https://64.media.tumblr.com/3e3bbf75d1e1a9b76e636b0bf55803a0/86671eb89df4ffb2-38/s640x960/36168538d0e3fd099d11580fe48f66479aebcd3b.gifv" />
