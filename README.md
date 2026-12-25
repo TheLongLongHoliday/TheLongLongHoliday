@@ -64,12 +64,26 @@
 <img src="https://64.media.tumblr.com/f397ff6d749fe8f13f5f4bf31a1ef43f/d1215376253edf62-7f/s250x400/d26eb209d83ffc3beceaa4a6a25c5a94807d4731.gifv" width="30%"/>
 <img src="https://64.media.tumblr.com/3e3bbf75d1e1a9b76e636b0bf55803a0/86671eb89df4ffb2-38/s640x960/36168538d0e3fd099d11580fe48f66479aebcd3b.gifv" />
 </div>
-
-<div>
+<br>
+<div align="middle">
 <img src="https://github.com/user-attachments/assets/1bd6513c-923a-41ad-a27c-0046625560b1" width="500" align="right"/>
-<img src="https://64.media.tumblr.com/acdbb9ce3d97c73f452b42532f5c1268/d1215376253edf62-b9/s250x400/53c9e14e17a0a74e1cbfa8960705cf5a3c6876af.gifv" width="30%" align="center"/>
-<img src="https://64.media.tumblr.com/3e3bbf75d1e1a9b76e636b0bf55803a0/86671eb89df4ffb2-38/s640x960/36168538d0e3fd099d11580fe48f66479aebcd3b.gifv" align="center"/>
+  <br><div align="center">
+  <img src="https://github.com/user-attachments/assets/1ea4644d-8765-4324-a51e-f28af7e97c1e" width="90"/>
+  <img src="https://github.com/user-attachments/assets/3c2fce99-5c58-491e-bedf-fed1aa4da637" width="90"/>
+  <img src="https://github.com/user-attachments/assets/f3ca267d-7df5-4db9-aa5e-237daeb259df" width="90"/>
+  <img src="https://github.com/user-attachments/assets/5ec435b3-fa83-4392-aa95-c0b8e01f38f6" width="90"/>
+  <img src="https://github.com/user-attachments/assets/232eca44-e8c5-4fff-aad1-e70bdb599f0e" width="90"/>
 </div>
+  <table align="left"">
+  <tr>
+    <td align="left">
+      <p>
+        $${\color{BurlyWood}@soukeyeeee} $$
+        $${\color{Peru}@witchinghourx} $$ $${\color{brown}@Flayedrocker} $$ $${\color{Mahogany}Ethan} $$ $${\color{Sienna}Evan} $$
+      </p>
+    </td>
+  </tr>
+</table>
 </div>
 
 <div align="center">
@@ -78,13 +92,6 @@
 
 
 `HELLO_WORLD.`
-
-
-
-
-
-
-
 
 
 
