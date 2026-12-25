@@ -62,7 +62,7 @@
 </div>
 <br><br>
 <div align="middle">
-<img src="https://github.com/user-attachments/assets/1bd6513c-923a-41ad-a27c-0046625560b1" width="500" align="right"/>
+<img src="https://github.com/user-attachments/assets/1bd6513c-923a-41ad-a27c-0046625560b1" width="450" align="right"/>
   <br>
 </div>
 <div align="center">
