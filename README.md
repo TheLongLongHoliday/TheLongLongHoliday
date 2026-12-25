@@ -10,20 +10,8 @@
   </a>
 <div align="left">
   <img src="https://64.media.tumblr.com/5d3fa33ce2f4ed2564b2dab2e92db663/ba24d8005f3ec98f-7d/s540x810/ec10eb57a148eb971cb047505bbd8225029be9f2.gifv" width="400"/>
-</div>
-  </p>
-  <p align="left">
-  <a href="https://ltcommanderkuna.straw.page/">
-    <img src="https://github.com/user-attachments/assets/a3169564-1557-4a74-9c6a-843d2d07103a" width="13%"/>
-    &nbsp;
-  </a>
-  <a href="https://kuna.atabook.org/">
-    <img src="https://github.com/user-attachments/assets/5bf7ee51-591b-4d92-82c2-41667247ed96" width="15%"/>
-  </a>
-  <a href="https://colormytree.me/2026/01KBK8PCXKKQAD1GJEGKW7FXJR">
-    <img src="https://github.com/user-attachments/assets/60fdbe84-7153-4bdc-a2c2-7a1988764289" width="15%"/>
-  </a>
-  </p>
+</div></p>
+<p align="left"><a href="https://ltcommanderkuna.straw.page/"><img src="https://github.com/user-attachments/assets/a3169564-1557-4a74-9c6a-843d2d07103a" width="13%"/></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://kuna.atabook.org/"><img src="https://github.com/user-attachments/assets/5bf7ee51-591b-4d92-82c2-41667247ed96" width="15%"/></a><a href="https://colormytree.me/2026/01KBK8PCXKKQAD1GJEGKW7FXJR"><img src="https://github.com/user-attachments/assets/60fdbe84-7153-4bdc-a2c2-7a1988764289" width="15%"/></a></p>
   
 
 <table align="left">
