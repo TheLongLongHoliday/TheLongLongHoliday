@@ -3,7 +3,7 @@
 </div>
 <br>
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/6deeef4a-1f4a-494c-8f58-11faab412e02" width="425" align="left"/>
+  <img src="https://github.com/user-attachments/assets/6deeef4a-1f4a-494c-8f58-11faab412e02" width="420" align="left"/>
   <p align="left">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=Moon+Dance&size=25&pause=1000&color=CEDE5C&center=true&vCenter=true&repeat=false&width=390&height=40&lines=%E2%9D%9D++The+struggle+itself+is+what+is+most+important.+%E2%9D%9E" alt="Typing SVG" />
