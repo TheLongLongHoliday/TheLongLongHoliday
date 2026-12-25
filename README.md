@@ -66,11 +66,11 @@
   <br>
 </div>
 <div align="center">
-  <a href="https://github.com/soukeyeeee"><img src="https://github.com/user-attachments/assets/3c2fce99-5c58-491e-bedf-fed1aa4da637" width="92"/></a>
-  <a href="https://github.com/witchinghourx"><img src="https://github.com/user-attachments/assets/f3ca267d-7df5-4db9-aa5e-237daeb259df" width="92"/></a>
-   <a href="https://github.com/Flayedrocker"><img src="https://github.com/user-attachments/assets/1ea4644d-8765-4324-a51e-f28af7e97c1e" width="92"/></a>
-  <img src="https://github.com/user-attachments/assets/5ec435b3-fa83-4392-aa95-c0b8e01f38f6" width="92"/>
-  <img src="https://github.com/user-attachments/assets/232eca44-e8c5-4fff-aad1-e70bdb599f0e" width="92"/>
+  <a href="https://github.com/soukeyeeee"><img src="https://github.com/user-attachments/assets/3c2fce99-5c58-491e-bedf-fed1aa4da637" width="90"/></a>
+  <a href="https://github.com/witchinghourx"><img src="https://github.com/user-attachments/assets/f3ca267d-7df5-4db9-aa5e-237daeb259df" width="90"/></a>
+   <a href="https://github.com/Flayedrocker"><img src="https://github.com/user-attachments/assets/1ea4644d-8765-4324-a51e-f28af7e97c1e" width="90"/></a>
+  <img src="https://github.com/user-attachments/assets/5ec435b3-fa83-4392-aa95-c0b8e01f38f6" width="90"/>
+  <img src="https://github.com/user-attachments/assets/232eca44-e8c5-4fff-aad1-e70bdb599f0e" width="90"/>
 </div>
   <table align="left"">
   <tr>
