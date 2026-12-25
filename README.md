@@ -33,7 +33,7 @@
       <p>$${\color{Sienna}he/him} $$ $${\color{SandyBrown}aroace} $$ $${\color{tan}trans} $$</p>
       <div align="center">
         <details>
-          <summary>$${\color{yellow}𝘳𝘦𝘸𝘢𝘳𝘥𝘴:} $$</summary>
+          <summary>$${\color{yellow}nominations:} $$</summary>
           <p align="center">
   <sub><a href="https://github.com/Knox-Event">ᴋɴᴏx-ᴇᴠᴇɴᴛ</a> ⭒ 
   <a href="https://github.com/THE-TEMPIST">ᴛʜᴇ-ᴛᴇᴍᴘɪꜱᴛ</a> ⭒ 
@@ -73,8 +73,7 @@
 </table>
 </div>
 <br><div align="center">
-  <img src="https://64.media.tumblr.com/3e3bbf75d1e1a9b76e636b0bf55803a0/86671eb89df4ffb2-38/s640x960/36168538d0e3fd099d11580fe48f66479aebcd3b.gifv" />
-  <br><img src="https://64.media.tumblr.com/3e3bbf75d1e1a9b76e636b0bf55803a0/86671eb89df4ffb2-38/s640x960/36168538d0e3fd099d11580fe48f66479aebcd3b.gifv" />
+<img src="https://64.media.tumblr.com/3e3bbf75d1e1a9b76e636b0bf55803a0/86671eb89df4ffb2-38/s640x960/36168538d0e3fd099d11580fe48f66479aebcd3b.gifv" />
 </div>
 
 <div align="center">
@@ -83,7 +82,6 @@
 
 
 `HELLO_WORLD.`
-
 
 
 
