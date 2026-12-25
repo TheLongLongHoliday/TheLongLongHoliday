@@ -84,7 +84,7 @@
 </table>
 </div>
   <br><br><br>
-<div align="center">
+<div align="left">
   <img src="https://img.shields.io/badge/❝%20...eventually%20anticipated,%20and%20even%20missed%20when%20absent.%20❞-352118" />
 </div>
 <br>
