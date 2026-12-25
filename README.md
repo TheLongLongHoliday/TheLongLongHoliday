@@ -29,7 +29,7 @@
 <table align="left">
   <tr>
     <td align="center" valign="middle" width="200">
-      <p>$${\color{brown}𝙺𝚞𝚗𝚊} $$ $${\color{Peru}or} $$ $${\color{BurlyWood}𝙳𝚊𝚝𝚊} $$</p>
+      <p>$${\color{brown}ᴋᴜnᴀ} $$ $${\color{Peru}☆} $$ $${\color{BurlyWood}ᴅᴀᴛᴀ} $$</p>
       <p>$${\color{Sienna}he/him} $$ $${\color{SandyBrown}aroace} $$ $${\color{tan}trans} $$</p>
       <div align="center">
         <details>
@@ -53,7 +53,8 @@
   <a href="https://github.com/herebyguilty-pt">ʜᴇʀᴇʙʏɢᴜɪʟᴛʏ-ᴘᴛ</a> ⭒ 
   <a href="https://github.com/PonyTown-collective">ᴘᴏɴʏᴛᴏᴡɴ-ᴄᴏʟʟᴇᴄᴛɪᴠᴇ</a> ⭒ 
   <a href="https://github.com/appreciation-pt">ᴀᴘᴘʀᴇᴄɪᴀᴛɪᴏɴ-ᴘᴛ</a> ⭒ 
-  <a href="https://github.com/pt-ship-nominations">ᴘᴛ-ꜱʜɪᴘ-ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ
+  <a href="https://github.com/pt-ship-nominations">ᴘᴛ-ꜱʜɪᴘ-ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ</a> ⭒ 
+  <a href="https://github.com/PT-LIMINAL-TITLES">ᴘᴛ-ʟɪᴍɪɴᴀʟ-ᴛɪᴛʟᴇꜱ
 </a>
   </sub>
           </p>
@@ -75,7 +76,6 @@
 <div align="center">
   <img src="https://github.com/user-attachments/assets/64f6d7b7-564a-4024-9a28-e9cd0ce95860" />
 </div>
-
 
 
 
