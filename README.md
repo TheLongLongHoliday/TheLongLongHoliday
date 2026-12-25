@@ -26,13 +26,15 @@
   </p>
   
 
-
-</table>
-</div>
-<div align="left">
-  <details>
-    <summary>$${\color{yellow}𝘳𝘦𝘸𝘢𝘳𝘥𝘴:} $$</summary>
-    <p align="center">
+<table align="left">
+  <tr>
+    <td align="center" valign="middle" width="200">
+      <p>$${\color{brown}Kuna} $$ $${\color{Peru}or} $$ $${\color{BurlyWood}Data} $$</p>
+      <p>$${\color{Sienna}he/him} $$ $${\color{SandyBrown}aroace} $$ $${\color{tan}trans} $$</p>
+      <div align="center">
+        <details>
+          <summary>$${\color{yellow}𝘳𝘦𝘸𝘢𝘳𝘥𝘴:} $$</summary>
+          <p align="center">
   <sub><a href="https://github.com/Knox-Event">ᴋɴᴏx-ᴇᴠᴇɴᴛ</a> ⭒ 
   <a href="https://github.com/THE-TEMPIST">ᴛʜᴇ-ᴛᴇᴍᴘɪꜱᴛ</a> ⭒ 
   <a href="https://github.com/title-town">ᴛɪᴛʟᴇ-ᴛᴏᴡɴ</a> ⭒ 
@@ -55,6 +57,13 @@
 </a>
   </sub>
 </p>
+    </td>
+    <td align="center" width="200">
+      <img src="https://github.com/user-attachments/assets/4c66cb3e-b43e-4125-9789-ff9588cab058" width="150" />
+      <sub>$${\color{tan}art \space by \space m0rbs \space on \space tumblr} $$</sub>
+    </td>
+</table>
+<br>
 </div>
 <br>
 <div align="center">
@@ -65,8 +74,6 @@
 
 
 
-```
-This text sits on a grey background.
-You can have multiple lines.
-But it's plain text only — no markdown, no images, no HTML.
-```   
+
+
+L
