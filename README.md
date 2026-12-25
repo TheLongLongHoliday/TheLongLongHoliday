@@ -73,13 +73,18 @@
 </table>
 </div>
 <br>
+          
+<div align="center">
+  <img src="https://64.media.tumblr.com/f397ff6d749fe8f13f5f4bf31a1ef43f/52670ea059f92c0f-9d/s250x400/f716fc5f772fa87d340633bf249508fba313f7ed.gifv" width="30%" />
+  &nbsp;&nbsp;&nbsp;<img src="https://64.media.tumblr.com/acdbb9ce3d97c73f452b42532f5c1268/513a3be4a80d250d-30/s250x400/3368f53c9b52a96ffcf94b41eaaf5719fad2a49c.gifv" width="30%" />
+</div>
+
 <div align="center">
   <img src="https://github.com/user-attachments/assets/64f6d7b7-564a-4024-9a28-e9cd0ce95860" />
 </div>
 
 
-
-
+`HELLO_WORLD.`
 
 
 
