@@ -43,7 +43,8 @@
   <a href="https://github.com/appreciation-pt">ᴀᴘᴘʀᴇᴄɪᴀᴛɪᴏɴ-ᴘᴛ</a> ⭒ 
   <a href="https://github.com/pt-ship-nominations">ᴘᴛ-ꜱʜɪᴘ-ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ</a> ⭒ 
   <a href="https://github.com/PT-LIMINAL-TITLES">ᴘᴛ-ʟɪᴍɪɴᴀʟ-ᴛɪᴛʟᴇꜱ</a> ⭒ 
-  <a href="https://github.com/SPECTERS-PUPPETS">ꜱᴘᴇᴄᴛᴇʀꜱ-ᴘᴜᴘᴘᴇᴛꜱ
+  <a href="https://github.com/SPECTERS-PUPPETS">ꜱᴘᴇᴄᴛᴇʀꜱ-ᴘᴜᴘᴘᴇᴛꜱ</a> ⭒ 
+  <a href="https://github.com/pt-pokemon">ᴘᴛ-ᴘᴏᴋᴇᴍᴏɴ
 </a>
   </sub>
           </p>
