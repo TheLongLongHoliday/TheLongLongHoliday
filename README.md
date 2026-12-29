@@ -44,7 +44,8 @@
   <a href="https://github.com/pt-ship-nominations">ᴘᴛ-ꜱʜɪᴘ-ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ</a> ⭒ 
   <a href="https://github.com/PT-LIMINAL-TITLES">ᴘᴛ-ʟɪᴍɪɴᴀʟ-ᴛɪᴛʟᴇꜱ</a> ⭒ 
   <a href="https://github.com/SPECTERS-PUPPETS">ꜱᴘᴇᴄᴛᴇʀꜱ-ᴘᴜᴘᴘᴇᴛꜱ</a> ⭒ 
-  <a href="https://github.com/pt-pokemon">ᴘᴛ-ᴘᴏᴋᴇᴍᴏɴ
+  <a href="https://github.com/pt-pokemon">ᴘᴛ-ᴘᴏᴋᴇᴍᴏɴ</a> ⭒ 
+  <a href="https://github.com/pt-inferno">ᴘᴛ-ɪɴꜰᴇʀɴᴏ
 </a>
   </sub>
           </p>
